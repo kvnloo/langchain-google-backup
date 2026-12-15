@@ -258,6 +258,12 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "audio_outputs": False,
         "video_outputs": False,
         "reasoning_output": True,
+        "reasoning_effort_levels": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+        ],
         "tool_calling": True,
         "structured_output": True,
         "attachment": True,
@@ -265,12 +271,6 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "image_url_inputs": True,
         "image_tool_message": True,
         "tool_choice": True,
-        "reasoning_effort_levels": [
-            "minimal",
-            "low",
-            "medium",
-            "high",
-        ],
         "reasoning_effort_default": "high",
         "cache": {
             "implicit": True,
@@ -293,6 +293,10 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "audio_outputs": False,
         "video_outputs": False,
         "reasoning_output": True,
+        "reasoning_effort_levels": [
+            "low",
+            "high",
+        ],
         "tool_calling": False,
         "attachment": True,
         "temperature": True,
@@ -301,17 +305,6 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "image_tool_message": True,
         "tool_choice": True,
         "cache": False,
-    },
-    "gemini-3-pro-preview": {
-        "image_url_inputs": True,
-        "pdf_inputs": True,
-        "image_tool_message": True,
-        "tool_choice": True,
-        "reasoning_effort_levels": [
-            "low",
-            "high",
-        ],
-        "reasoning_effort_default": "high",
     },
     "gemini-3.1-flash-image": {
         "name": "Nano Banana 2",
@@ -331,6 +324,10 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "audio_outputs": False,
         "video_outputs": False,
         "reasoning_output": True,
+        "reasoning_effort_levels": [
+            "minimal",
+            "high",
+        ],
         "tool_calling": False,
         "attachment": True,
         "temperature": True,
@@ -338,17 +335,6 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "image_tool_message": True,
         "tool_choice": True,
         "cache": False,
-    },
-    "gemini-3.1-flash-image-preview": {
-        "image_url_inputs": True,
-        "pdf_inputs": True,
-        "image_tool_message": True,
-        "tool_choice": True,
-        "reasoning_effort_levels": [
-            "minimal",
-            "high",
-        ],
-        "reasoning_effort_default": "minimal",
     },
     "gemini-3.1-flash-lite": {
         "name": "Gemini 3.1 Flash Lite",
@@ -368,6 +354,12 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "audio_outputs": False,
         "video_outputs": False,
         "reasoning_output": True,
+        "reasoning_effort_levels": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+        ],
         "tool_calling": True,
         "structured_output": True,
         "attachment": True,
@@ -375,12 +367,6 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "image_url_inputs": True,
         "image_tool_message": True,
         "tool_choice": True,
-        "reasoning_effort_levels": [
-            "minimal",
-            "low",
-            "medium",
-            "high",
-        ],
         "reasoning_effort_default": "minimal",
         "cache": {
             "implicit": True,
@@ -404,6 +390,10 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "audio_outputs": False,
         "video_outputs": False,
         "reasoning_output": True,
+        "reasoning_effort_levels": [
+            "minimal",
+            "high",
+        ],
         "tool_calling": True,
         "structured_output": False,
         "attachment": True,
@@ -412,19 +402,6 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "image_tool_message": True,
         "tool_choice": True,
         "cache": False,
-    },
-    "gemini-3.1-flash-lite-preview": {
-        "image_url_inputs": True,
-        "pdf_inputs": True,
-        "image_tool_message": True,
-        "tool_choice": True,
-        "reasoning_effort_levels": [
-            "minimal",
-            "low",
-            "medium",
-            "high",
-        ],
-        "reasoning_effort_default": "minimal",
     },
     "gemini-3.1-flash-live-preview": {
         "name": "Gemini 3.1 Flash Live Preview",
@@ -442,6 +419,12 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "audio_outputs": True,
         "video_outputs": False,
         "reasoning_output": True,
+        "reasoning_effort_levels": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+        ],
         "tool_calling": True,
         "structured_output": False,
         "attachment": True,
@@ -495,6 +478,11 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "audio_outputs": False,
         "video_outputs": False,
         "reasoning_output": True,
+        "reasoning_effort_levels": [
+            "low",
+            "medium",
+            "high",
+        ],
         "tool_calling": True,
         "structured_output": True,
         "attachment": True,
@@ -502,11 +490,6 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "image_url_inputs": True,
         "image_tool_message": True,
         "tool_choice": True,
-        "reasoning_effort_levels": [
-            "low",
-            "medium",
-            "high",
-        ],
         "reasoning_effort_default": "high",
         "cache": {
             "implicit": {
@@ -532,6 +515,11 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "audio_outputs": False,
         "video_outputs": False,
         "reasoning_output": True,
+        "reasoning_effort_levels": [
+            "low",
+            "medium",
+            "high",
+        ],
         "tool_calling": True,
         "structured_output": True,
         "attachment": True,
@@ -539,11 +527,6 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "image_url_inputs": True,
         "image_tool_message": True,
         "tool_choice": True,
-        "reasoning_effort_levels": [
-            "low",
-            "medium",
-            "high",
-        ],
         "reasoning_effort_default": "high",
         "cache": {
             "implicit": True,
@@ -568,6 +551,12 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "audio_outputs": False,
         "video_outputs": False,
         "reasoning_output": True,
+        "reasoning_effort_levels": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+        ],
         "tool_calling": True,
         "structured_output": True,
         "attachment": True,
@@ -575,12 +564,6 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "image_url_inputs": True,
         "image_tool_message": True,
         "tool_choice": True,
-        "reasoning_effort_levels": [
-            "minimal",
-            "low",
-            "medium",
-            "high",
-        ],
         "reasoning_effort_default": "medium",
         "cache": {
             "implicit": True,
@@ -604,6 +587,12 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "audio_outputs": False,
         "video_outputs": False,
         "reasoning_output": True,
+        "reasoning_effort_levels": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+        ],
         "tool_calling": True,
         "structured_output": True,
         "attachment": True,
@@ -611,12 +600,6 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "image_url_inputs": True,
         "image_tool_message": True,
         "tool_choice": True,
-        "reasoning_effort_levels": [
-            "minimal",
-            "low",
-            "medium",
-            "high",
-        ],
         "reasoning_effort_default": "minimal",
         "cache": {
             "implicit": True,
@@ -665,6 +648,12 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "audio_outputs": False,
         "video_outputs": False,
         "reasoning_output": True,
+        "reasoning_effort_levels": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+        ],
         "tool_calling": True,
         "structured_output": True,
         "attachment": True,
@@ -672,12 +661,6 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "image_url_inputs": True,
         "image_tool_message": True,
         "tool_choice": True,
-        "reasoning_effort_levels": [
-            "minimal",
-            "low",
-            "medium",
-            "high",
-        ],
         "reasoning_effort_default": "medium",
         "cache": {
             "implicit": {
@@ -704,6 +687,11 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "audio_outputs": False,
         "video_outputs": False,
         "reasoning_output": True,
+        "reasoning_effort_levels": [
+            "low",
+            "medium",
+            "high",
+        ],
         "tool_calling": True,
         "structured_output": True,
         "attachment": True,
@@ -733,6 +721,11 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "audio_outputs": False,
         "video_outputs": False,
         "reasoning_output": True,
+        "reasoning_effort_levels": [
+            "low",
+            "medium",
+            "high",
+        ],
         "tool_calling": True,
         "structured_output": True,
         "attachment": True,
@@ -765,6 +758,11 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "audio_outputs": False,
         "video_outputs": False,
         "reasoning_output": True,
+        "reasoning_effort_levels": [
+            "low",
+            "medium",
+            "high",
+        ],
         "tool_calling": True,
         "structured_output": True,
         "attachment": True,
@@ -772,11 +770,6 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "image_url_inputs": True,
         "image_tool_message": True,
         "tool_choice": True,
-        "reasoning_effort_levels": [
-            "low",
-            "medium",
-            "high",
-        ],
         "reasoning_effort_default": "medium",
         "cache": {
             "implicit": {
@@ -801,6 +794,11 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "audio_outputs": False,
         "video_outputs": False,
         "reasoning_output": True,
+        "reasoning_effort_levels": [
+            "low",
+            "medium",
+            "high",
+        ],
         "tool_calling": True,
         "structured_output": True,
         "attachment": True,
@@ -810,11 +808,6 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "tool_choice": True,
         "mid_conversation_system_messages": True,
         "mid_conversation_tools": True,
-        "reasoning_effort_levels": [
-            "low",
-            "medium",
-            "high",
-        ],
         "reasoning_effort_default": "medium",
         "cache": {
             "implicit": {
@@ -839,6 +832,12 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "audio_outputs": False,
         "video_outputs": False,
         "reasoning_output": True,
+        "reasoning_effort_levels": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+        ],
         "tool_calling": True,
         "structured_output": True,
         "attachment": True,
@@ -848,12 +847,6 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "tool_choice": True,
         "mid_conversation_system_messages": True,
         "mid_conversation_tools": True,
-        "reasoning_effort_levels": [
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-        ],
         "reasoning_effort_default": "high",
         "cache": {
             "implicit": {
@@ -878,6 +871,12 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "audio_outputs": False,
         "video_outputs": False,
         "reasoning_output": True,
+        "reasoning_effort_levels": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+        ],
         "tool_calling": True,
         "structured_output": True,
         "attachment": True,
@@ -887,12 +886,6 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "tool_choice": True,
         "mid_conversation_system_messages": True,
         "mid_conversation_tools": True,
-        "reasoning_effort_levels": [
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-        ],
         "reasoning_effort_default": "high",
         "cache": {
             "implicit": {
@@ -966,6 +959,11 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "audio_outputs": False,
         "video_outputs": False,
         "reasoning_output": True,
+        "reasoning_effort_levels": [
+            "low",
+            "medium",
+            "high",
+        ],
         "tool_calling": True,
         "structured_output": True,
         "attachment": True,
@@ -997,6 +995,12 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "audio_outputs": False,
         "video_outputs": False,
         "reasoning_output": True,
+        "reasoning_effort_levels": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+        ],
         "tool_calling": True,
         "structured_output": True,
         "attachment": True,
@@ -1026,6 +1030,11 @@ _PROFILES: dict[str, dict[str, Any]] = {
         "audio_outputs": False,
         "video_outputs": False,
         "reasoning_output": True,
+        "reasoning_effort_levels": [
+            "low",
+            "medium",
+            "high",
+        ],
         "tool_calling": True,
         "structured_output": True,
         "attachment": True,
