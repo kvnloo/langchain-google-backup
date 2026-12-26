@@ -1,5 +1,6 @@
 """Tests for the _image_utils module."""
 
+import base64
 from unittest.mock import Mock, call, patch
 
 import pytest
@@ -139,3 +140,10 @@ class TestImageBytesLoader:
         assert part.inline_data is not None
         assert part.inline_data.mime_type == "image/png"
         assert part.file_data is None
+
+    def test_load_bytes_multiline_base64(self) -> None:
+        """Test that load_bytes decodes MIME-wrapped multiline base64 data URIs."""
+        payload = b"0123456789abcdef" * 8  # 128 bytes (> 57-byte first line)
+        data_uri = "data:application/pdf;base64," + base64.encodebytes(payload).decode()
+
+        assert self.loader.load_bytes(data_uri) == payload
